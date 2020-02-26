@@ -17,3 +17,9 @@ Here are another measurements:
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/distance_histogram/A3_25m.png)  
   
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/distance_histogram/A6_30m.png)  
+You could see here that maximum scattering at 30m is 30cm (1% from the distance value).  
+  
+All these measurements were captured with "PCB_project_v4".  
+Laser voltage: 16V  
+APD voltage: 130V  
+Comparator : 50mv  
