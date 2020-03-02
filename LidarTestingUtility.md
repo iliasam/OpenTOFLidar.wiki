@@ -18,3 +18,8 @@ A field at the center of the utility is used for displaying data analyse results
   
 "AVR WIDTH" - average value of "WIDTH" column.  
 "WIDTH std. dev" - standard deviation calculated from "WIDTH" column data.  
+
+The is a histogram  under the results text field. It shows "START" column values scattering. Horizontal axis is in BINs, vertical - number of measurements.  
+  
+Right panel is used for controlling and setting parameters of the LIDAR.  
+"Autore"
