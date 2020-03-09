@@ -16,3 +16,18 @@ See BOM with all calculations: "TotalBOM.xlsx".
   
 There is a big article in Russian about this project: https://habr.com/ru/post/485574/
 
+![](https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/lidar_photo_small.jpg)  
+
+That is how it's components are assembled:  
+<img src="https://github.com/iliasam/OpenTOFLidar/blob/develop/Mechanical/Assembly2.png" height="600">  
+
+This repository is still under development.  
+See project's Wiki for more information: https://github.com/iliasam/OpenTOFLidar/wiki  
+  
+Video of using OpenTOFLidar for Autonomous Robot Navigation:
+????????????????????????
+
+
+
+
+
