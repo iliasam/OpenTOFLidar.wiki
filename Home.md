@@ -20,6 +20,9 @@ There is a big article in Russian about this project: https://habr.com/ru/post/4
 
 That is how it's components are assembled:  
 <img src="https://github.com/iliasam/OpenTOFLidar/blob/develop/Mechanical/Assembly2.png" height="600">  
+  
+Structure schematic of this LIDAR:  
+<img src="https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/structure.png" width="600">  
 
 This repository is still under development.  
 See project's Wiki for more information: https://github.com/iliasam/OpenTOFLidar/wiki  
