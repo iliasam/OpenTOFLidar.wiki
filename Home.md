@@ -18,7 +18,7 @@ There is a big article in Russian about this project: https://habr.com/ru/post/4
 
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/lidar_photo_small.jpg)  
 
-That is how it's components are assembled:  
+That is how its components are assembled:  
 <img src="https://github.com/iliasam/OpenTOFLidar/blob/develop/Mechanical/Assembly2.png" height="600">  
   
 Structure schematic of this LIDAR:  
