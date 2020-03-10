@@ -29,8 +29,8 @@ Structure schematic of this LIDAR:
 This repository is still under development.  
 See project's Wiki for more information: https://github.com/iliasam/OpenTOFLidar/wiki  
   
-Video of using OpenTOFLidar for Autonomous Robot Navigation:
-????????????????????????
+Video about OpenTOFLidar:
+https://youtu.be/lTPH_Xa9yCk
 
 
 
