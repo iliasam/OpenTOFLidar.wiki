@@ -1,5 +1,6 @@
 # OpenTOFLidar
-Open Hardware scanning laser rangefinder based on Time-of-Flight principle.  
+Open Hardware scanning laser rangefinder based on Time-of-Flight principle. No standalone laser rangefinder modules where used in this LIDAR, so its schematic and firmware are fully open.  
+ 
 Its parameters:  
 * Scanning speed: 15 scans/second
 * Resolution: ~ 1% of distance, but not better than ±2 cm
