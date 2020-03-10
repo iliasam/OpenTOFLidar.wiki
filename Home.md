@@ -14,6 +14,7 @@ Its parameters:
 
 Price of the components of this LIDAR is ~114$ (without delivery).  
 See BOM with all calculations: "TotalBOM.xlsx".  
+This LIDAR is using COTS (Commercial Off-The-Shelf) optical components - standard lenses for surveillance cameras.  
   
 There is a big article in Russian about this project: https://habr.com/ru/post/485574/
 
