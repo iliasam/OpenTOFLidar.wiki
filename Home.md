@@ -31,8 +31,8 @@ See project's Wiki for more information: https://github.com/iliasam/OpenTOFLidar
   
 Video about OpenTOFLidar:
 https://youtu.be/lTPH_Xa9yCk
-
-
+  
+See also: https://hackaday.io/project/170087-opentoflidar  
 
 
 
