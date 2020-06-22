@@ -1,4 +1,4 @@
-No optics (laser lens, APD lens, mirror) is installed. Laser and APD are directed upwards.  
+No optics (laser lens, APD lens, mirror) is installed. Optics holders are present. Laser and APD are directed upwards.  
 Be careful - additional background light could increase noise - is good seen at histogram.  
 
 ## Test 1 - changing laser voltage and distance
