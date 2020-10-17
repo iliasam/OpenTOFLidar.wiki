@@ -1,5 +1,5 @@
 Recommended PCB assembling sequence:  
-1. Install 3.3V linear voltage regulator, MCU, programming and UART header, LED, quartz. Load "not_sacnning_firmware" to MCU.  
+1. Install 3.3V linear voltage regulator, MCU, programming and UART header, LED, quartz. Load "not_sсanning_firmware" to MCU.  
 If the firmware is running, LED must blink and you could read parameters from MCU by "LidarTestingUtility".  
 
 2. Install TDC, its quartz. Enable "Auto Request Batch" in utility. There must be pulses at "LASER_PULSE" net.  
