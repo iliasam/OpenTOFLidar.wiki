@@ -20,7 +20,9 @@ A field at the center of the utility is used for displaying data analyse results
 "WIDTH std. dev" - standard deviation calculated from "WIDTH" column data.  
 
 There is a histogram  under the results text field. It shows "START" column values scattering. Horizontal axis is in BINs, vertical - number of measurements.  
-  
+
+***
+
 Right panel is used for controlling and setting parameters of the LIDAR.  
 "Auto requests" - send request for settings periodically.  
 "Laser Volt" - power voltage of laser module.  
@@ -30,14 +32,20 @@ Right panel is used for controlling and setting parameters of the LIDAR.
 "APD Volt. Feedback" - type of APD voltage controlling - manual (setted PWM) of auto (setted voltage).  
 "Comp Volt" - TIA comparator threshold voltage.  
 "Ref distance" - distance to a reference object. Used with **non-scanning** firmware only. You need to enter current distance to the object and press "SET" button.  
+"BIN Length" - current TDC BIN length in mm. This value could be changed by "SET" button.
   
 "Raw TOF" - current delay between laser pulse and received signal, in BINs.  
 "Raw TOF width" - current received pulse width, in BINs.  
 "Distance" - current distance to the object. Calculated by firmware.  
+"State Mask" - bit field with current device state. See [this description.](https://github.com/iliasam/OpenTOFLidar/wiki/State-Mask-bits-description)  
+"Info" button - get description for active bits of "State Mask".  
 
+***
 
 "Reset MCU" - send reset MCU request.  
 "Save to Flash" - request to save current MCU settings to Flash.  
+
+***
 
 There is a special function of logging averaged captured data presents in this utility. It is used for delay calibration. Logging is controlled from "Slow Logging" panel. Data are saved to the application path. Do not change any Lidar parameters during logging enabled - or it will give wrong measurements for calibration.  
   
