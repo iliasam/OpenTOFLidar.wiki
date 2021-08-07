@@ -2,7 +2,7 @@ Recommended PCB assembling sequence:
 1. Install 3.3V linear voltage regulator, MCU, programming and UART header, LED, quartz. Load "not_sсanning_firmware" to MCU.  
 If the firmware is running, LED must blink and you could read parameters from MCU by "LidarTestingUtility".  
 
-2. Install TDC, all components around it, including its quartz. Enable "Auto Request Batch" in utility. There must be pulses at "LASER_PULSE" net (~1 ms period, 3.3V amplitude).  
+2. Install TDC, all components around it, including its quartz. Enable "Auto Request Batch" in utility. There must be pulses at "LASER_PULSE" net (~1 ms period, 1us width, 3.3V amplitude).  
 3. Install laser DC-DC components, laser MOSFET driver. Check "Vlaser" - it must change by manual commands from utility. Check that pulses presents at the MOSFET driver output (pins 2,3).  
 4. Install MOSFET, Laser diode, diode D7, and other lasers components. Check that laser is working by camera. Do not look to the laser!!  Check laser current pulses by connecting J2 to the oscilloscope. Current must change with changing "Vlaser".  
 5. Install lasers comparator components. Check pulses at the comparator output.
