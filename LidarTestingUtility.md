@@ -55,4 +55,4 @@ This page is used for calculating delay calibration coefficients.
 You need to load captured log file by pressing "Select File". After that a delay distribution plot will be shown. Horizontal axis is "WIDTH" in BINs, vertical axis is "START" offset (minimal "START" value from the log is used as zero level).  
 You need to move "Fit Start" slider to set start position of the fitting process and press "Fit" button.  
 The resulting curve would be shown like at the picture above.  
-If this resulting curve looks fine, you can load it's coefficients to the MCU by pressing "Send Coeffs. to MCU" button.  
+If this resulting curve looks fine, you can load its coefficients to the MCU by pressing "Send Coeffs. to MCU" button.  
