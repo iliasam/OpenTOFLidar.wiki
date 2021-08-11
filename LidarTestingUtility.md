@@ -27,9 +27,9 @@ Right panel is used for controlling and setting parameters of the LIDAR.
 "Auto requests" - send request for settings periodically.  
 "Laser Volt" - power voltage of laser module.  
 "APD Volt" - measured APD voltage.  
-"APD PWM" - current PWM width in timer ticks. Can be setted manually.  
+"APD PWM" - current PWM width in timer ticks. Can be set manually.  
 "APD Targ. Volt" - APD target voltage. Used in auto-feedback mode.  
-"APD Volt. Feedback" - type of APD voltage controlling - manual (setted PWM) of auto (setted voltage).  
+"APD Volt. Feedback" - type of APD voltage controlling - manual (set PWM) of auto (set voltage).  
 "Comp Volt" - TIA comparator threshold voltage.  
 "Ref distance" - distance to a reference object. Used with **non-scanning** firmware only. You need to enter current distance to the object and press "SET" button.  
 "BIN Length" - current TDC BIN length in mm. This value could be changed by "SET" button.
