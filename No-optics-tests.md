@@ -1,5 +1,6 @@
 No optics (laser lens, APD lens, mirror) is installed. Optics holders are present. Laser and APD are directed upwards.  
 Be careful - additional background light could increase noise - is good seen at histogram.  
+Signal is measured at TIA positive output (J1 connector).
 
 ## Test 1 - changing laser voltage and distance
 PCB v1 (AD500-8); APD voltage - 88.5V  (close to breakdown, so gain is >80)
