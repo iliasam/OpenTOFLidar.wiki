@@ -9,7 +9,7 @@ Button "Start" is used for sending "batch" measurements request (100 measurement
 
 Left table is used for displaying raw measurements results from the TDC. "START" column is delay between laser pulse and received signal, "WIDTH" is pulse width. "CORR. START" is calculated by utility from "START" and "WIDTH" data by calibration formula. All values in TDC BINs.  
 
-A field at the center of the utility is used for displaying data analyse results.  
+A field at the center of the utility is used for displaying data analyze results.  
 "AVR TOF" - average value of "START" column.  
 "TOF std. dev" - standard deviation calculated from "START" column data.  
 "Max diff": maximum "START" values scattering.  
@@ -36,7 +36,7 @@ Right panel is used for controlling and setting parameters of the LIDAR.
   
 "Raw TOF" - current delay between laser pulse and received signal, in BINs.  
 "Raw TOF width" - current received pulse width, in BINs.  
-"Distance" - current distance to the object. Calculated by firmware.  
+"Distance" - current distance to the object. Calculated by firmware. Zero if delay correction coefficients are not written to MCU.  
 "State Mask" - bit field with current device state. See [this description.](https://github.com/iliasam/OpenTOFLidar/wiki/State-Mask-bits-description)  
 "Info" button - get description for active bits of "State Mask".  
 
@@ -51,7 +51,7 @@ There is a special function of logging averaged captured data presents in this u
   
 ## Calibration page  
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_calib1.png)  
-This page is used for calculating delay calibration coefficients.  
+This page is used for calculating delay correction coefficients.  
 You need to load captured log file by pressing "Select File". After that a delay distribution plot will be shown. Horizontal axis is "WIDTH" in BINs, vertical axis is "START" offset (minimal "START" value from the log is used as zero level).  
 You need to move "Fit Start" slider to set start position of the fitting process and press "Fit" button.  
 The resulting curve would be shown like at the picture above.  
