@@ -1,3 +1,5 @@
+Schematic for v4: [Link](https://raw.githubusercontent.com/iliasam/OpenTOFLidar/develop/PCB/PCB_project_v4/Schematic_v4b.png)
+
 Recommended PCB assembling sequence:  
 1. Install 3.3V linear voltage regulator, MCU, programming and UART header, LED, quartz. Load "not_sсanning_firmware" to MCU.  
 If the firmware is running, LED must blink and you could read parameters from MCU by "LidarTestingUtility".  
@@ -5,7 +7,7 @@ If the firmware is running, LED must blink and you could read parameters from MC
 3. Install laser DC-DC components, laser MOSFET driver. Check "Vlaser" - it must change by manual commands from utility. Check that pulses presents at the MOSFET driver output (pins 2,3).  
 4. Install MOSFET, Laser diode, diode D7, and other lasers components. Do not use leaded resistor for R19! Check that laser is working by camera (notice that not all cameras could "see" IR light). Do not look to the laser!!  Check laser current pulses by connecting J2 to the oscilloscope. Current must change with changing "Vlaser".  Examples: [Link](https://github.com/iliasam/OpenTOFLidar/tree/develop/Images/Oscilloscope/LaserCurrent)  
 5. Install lasers comparator components. Check pulses at the comparator output.
-6. Install APD DC-DC components (Q1 and others). Check "APD_V" - it must change by manual commands from utility.  
+6. Install APD DC-DC components (Q1 and others). Check "APD_V" - it must be changing by manual commands from utility. Confirm that "APD Volt" value displayed in utility is the same as "APD_V" (measured by voltmeter).  
 7.  Install protection diode D6, C1, L1.  
 8. Install TIA and other components.
 9. Install APD. Check pulses at J1 - they should appear if there is some object close to laser and APD. Don't forget that APD gain is depending on "APD_V".  
