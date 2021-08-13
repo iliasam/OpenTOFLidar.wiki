@@ -3,7 +3,7 @@ Recommended PCB assembling sequence:
 If the firmware is running, LED must blink and you could read parameters from MCU by "LidarTestingUtility".  
 2. Install TDC, all components around it, including its quartz. Enable "Auto Request Batch" in utility. There must be pulses at "LASER_PULSE" net (~1 ms period, 1us width, 3.3V amplitude).  
 3. Install laser DC-DC components, laser MOSFET driver. Check "Vlaser" - it must change by manual commands from utility. Check that pulses presents at the MOSFET driver output (pins 2,3).  
-4. Install MOSFET, Laser diode, diode D7, and other lasers components. Do not use leaded resistor for R19! Check that laser is working by camera (notice that not all cameras could "see" IR light). Do not look to the laser!!  Check laser current pulses by connecting J2 to the oscilloscope. Current must change with changing "Vlaser".  
+4. Install MOSFET, Laser diode, diode D7, and other lasers components. Do not use leaded resistor for R19! Check that laser is working by camera (notice that not all cameras could "see" IR light). Do not look to the laser!!  Check laser current pulses by connecting J2 to the oscilloscope. Current must change with changing "Vlaser".  Examples: [Link](https://github.com/iliasam/OpenTOFLidar/tree/develop/Images/Oscilloscope/LaserCurrent)  
 5. Install lasers comparator components. Check pulses at the comparator output.
 6. Install APD DC-DC components (Q1 and others). Check "APD_V" - it must change by manual commands from utility.  
 7.  Install protection diode D6, C1, L1.  
