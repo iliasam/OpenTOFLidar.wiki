@@ -9,8 +9,8 @@ If the firmware is running, LED must blink and you could read parameters from MC
 5. Install lasers comparator components. Check pulses at the comparator output.
 6. Install APD DC-DC components (Q1 and others), but do not install TIA (DA3) at this step! Check "APD_V" - it must be changing by manual commands from utility. Confirm that "APD Volt" value displayed in utility is the same as "APD_V" (measured by voltmeter).  
 If you can get >100V, you can set target APD voltage using "APD Targ. Volt" - see [Link](https://github.com/iliasam/OpenTOFLidar/wiki/LidarTestingUtility)  
-7.  Install protection diode D6, C1, L1.  
+7.  Install protection diode D6, C1, L1. TIA is very sensitive to static electricity!    
 8. Install TIA and other components.
-9. Install APD. Check pulses at J1 - they should appear if there is some object close to laser and APD. Don't forget that APD gain is depending on "APD_V".  
+9. Install APD. Check pulses at J1 - they should appear if there is some object get close to laser and APD. Don't forget that APD gain is depending on "APD_V".  
 10. Install APD comparator components. Check pulses at the comparator output.
 11. Install BLDC motor driver. Check that motor is working. You could try to set PWM value manually at the utility ("Motor Settings" -> "Motor Manual PWM" -> "Set").  
