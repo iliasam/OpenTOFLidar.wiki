@@ -1,7 +1,7 @@
 Used oscilloscopes: 
 * Uni-T UTD2025C, 25 MHz bandwidth  
 * Tektronix TDS540D, 500 MHz bandwidth  
-
+Used probe: UT-P01 with 10x enabled (25 MHz bandwidth).  
 
 Measuring signal at laser current output J2:  
   
