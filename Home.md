@@ -9,7 +9,7 @@ Its parameters:
 * Angular resolution: 0.5 deg
 * Measurements frequency: ~11 kHz
 * Scanning angular range: ~230 deg, could be increased by changing mechanics
-* Power: 0.1 A  at 5V (0.5 W). Start current could be bigger than 0.8 A.
+* Power: 0.15 A  at 5V (0.75 W). Start peak current could be bigger than 0.8 A.
 * Size: 50x50x120 mm
 
 Price of the components of this LIDAR is ~114$ (without delivery).  
