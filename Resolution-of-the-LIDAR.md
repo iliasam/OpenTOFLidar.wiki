@@ -28,5 +28,5 @@ Comparator : 50mv
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/NoiseLevel.png)  
 Lidar was tested with two types of lenses: one is factory made, with entrance pupil diameter - 14 mm, 
 and other is simple single lens with ~24mm entrance pupil diameter.  
-Target was white/gray wall.
+Target was white/gray wall.  
 "14 mm gray" line was plot using data above.
