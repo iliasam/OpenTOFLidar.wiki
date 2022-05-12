@@ -17,5 +17,13 @@ All measurement must be done at the same distance, 1.5m for example.
 * Press "STOP" button in "Slow Recording" panel when received signal will be low (when histogram will be too wide and unstable).
 You need to collect at least 20-30 points with different amplitude using this method.
 
-
+## Processing calibration data
+* You need to open "Calibration" page in "LidarTestingUtility"
+* Load calibration data using "Last File" or "Select File" buttons in "Open" group.
+Collected data should look so (every captured point is marked by small cross):  
+![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_calib1.png)  
+ Horizontal axis is "WIDTH" in BINs, vertical axis is "START" offset (minimal "START" value from the log is used as zero level).  
+* You need to move "Fit Start" slider to set start position of the fitting process and press "Fit" button.  
+The resulting curve would be shown like at the picture above (red line). If this resulting curve looks fine, you can load its coefficients to the MCU by pressing "Send Coeffs. to MCU" button.
+* Press "Save to Flash" at "Main" page in "LidarTestingUtility".
 
