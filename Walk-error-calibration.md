@@ -6,7 +6,7 @@ See this description: https://github.com/iliasam/OpenTOFLidar/wiki/TDC-data-proc
 ## Collecting calibration data
 Firstly you will need to collect data to process.  
 Data must be collected with stopped mirror.  
-Calibration is correct only for LIDAR parameters that was set during calibration (laser voltage, APD voltage, comparator threshold voltage).  
+Calibration is correct only for LIDAR parameters that was set during calibration (laser voltage, APD voltage, comparator threshold voltage). So if you change that parameters, you will need to do calibration again.     
 All measurement must be done at the same distance, 1.5m for example.
 * You need to run "LidarTestingUtility", open connection, confirm that distance is measured stabile.  
 * Set "Auto Request Batch" switch.  
