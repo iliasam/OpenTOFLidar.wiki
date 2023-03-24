@@ -29,4 +29,4 @@ Comparator : 50mv
 Lidar was tested with two types of lenses: one is factory made, with entrance pupil diameter - 14 mm, 
 and other is simple single lens with ~24mm entrance pupil diameter.  
 Target was white/gray wall.  
-"14 mm gray" line was plot using data above.
+"14 mm gray" line was plot using data above (with scanning mirror).
