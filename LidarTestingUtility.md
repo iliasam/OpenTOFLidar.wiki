@@ -1,4 +1,4 @@
-This utility is used for testing LIDAR in non-scanning mode. It could be used for changing all parameters of the LIDAR.  
+This utility is used for testing LIDAR in non-scanning mode. It can be used for changing all parameters of the LIDAR.  
 Also it is used for testing work of the LIDAR.  
 It looks so:  
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_screen.png)  
@@ -31,8 +31,8 @@ Right panel is used for controlling and setting parameters of the LIDAR.
 "APD Targ. Volt" - APD target voltage. Used in auto-feedback mode.  
 "APD Volt. Feedback" - type of APD voltage controlling - manual (set PWM) of auto (set voltage).  
 "Comp Volt" - TIA comparator threshold voltage.  
-"Ref distance" - distance to a reference object. Used with **non-scanning** firmware only. You need to enter current distance to the object and press "SET" button.  
-"BIN Length" - current TDC BIN length in mm. This value could be changed by "SET" button.
+"Ref distance" - distance to a reference object. Used with **non-scanning firmware only**. You need to enter current distance to the object and press "SET" button. So this is a part of calibration.    
+"BIN Length" - current TDC BIN length in mm. This value can be changed by "SET" button.
   
 "Raw TOF" - current delay between laser pulse and received signal, in BINs.  
 "Raw TOF width" - current received pulse width, in BINs.  
