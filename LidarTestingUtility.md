@@ -47,7 +47,7 @@ Right panel is used for controlling and setting parameters of the LIDAR.
 
 ***
 
-There is a special function of logging averaged captured data presents in this utility. It is used for delay calibration. Logging is controlled from "Slow Logging" panel. Data are saved to the application path. Do not change any Lidar parameters during logging enabled - or it will give wrong measurements for calibration.  
+There is a special function of logging averaged captured data presents in this utility. It is used for delay calibration. Logging is controlled from "Slow Recording" panel. Data are saved to the application path. Do not change any Lidar parameters during logging enabled - or it will give wrong measurements for calibration.  
   
 ## Calibration page  
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_calib1.png)  
