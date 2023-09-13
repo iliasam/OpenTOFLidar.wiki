@@ -3,11 +3,12 @@ This calibration in needed to compensate walk error - error in time measurement,
 To compensate this error, MCU can calculate a special correction, based on measured pulse width (pulse width is correlated with pulse amplitude).  
 See this description: https://github.com/iliasam/OpenTOFLidar/wiki/TDC-data-processing  
 
-## Collecting calibration data
+## Collecting calibration data  
 Firstly you will need to collect data to process.  
+Needed data is: TOF measurements at single distance, but with different amplitudes.  
 Data must be collected with stopped mirror.  
 Calibration is correct only for LIDAR parameters that was set during calibration (laser voltage, APD voltage, comparator threshold voltage). So if you change that parameters, you will need to do calibration again.     
-All measurement must be done at the same distance, 1.5m for example.
+All measurement must be done at the same distance, 1.5m for example. But do not make is very big - you need to have first measurements with big amplitudes.  
 * You need to run "LidarTestingUtility", open connection, confirm that distance is measured stable.  
 * Set "Auto Request Batch" switch.  
 * Confirm that received signal is really high (see histogram width and "AVR WIDTH" value).  
