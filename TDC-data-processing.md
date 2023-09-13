@@ -4,7 +4,7 @@ See [source code](https://github.com/iliasam/OpenTOFLidar/blob/develop/Firmware/
 [source code](https://github.com/iliasam/OpenTOFLidar/blob/develop/Firmware/scanning_fw/dist_measurement.c) for scanning mode.  
   
 "Reference zero distance, BIN" is calculated during scanning using measurement distance to a "reference plate".  
-Amplitude changing compensation is used to compensate time "walk error".  
+Amplitude changing compensation is used to compensate time "[Walk error](https://github.com/iliasam/OpenTOFLidar/wiki/Walk-error-calibration)".  
   
 "BIN length" value is stored in Flash, this value must be measured and programmed to the MCU during BIN length calibration.  
 See "BIN Length" value in "LidarTestingUtility".  
