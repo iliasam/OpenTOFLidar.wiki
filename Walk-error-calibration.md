@@ -8,11 +8,11 @@ Firstly you will need to collect data to process.
 Data must be collected with stopped mirror.  
 Calibration is correct only for LIDAR parameters that was set during calibration (laser voltage, APD voltage, comparator threshold voltage). So if you change that parameters, you will need to do calibration again.     
 All measurement must be done at the same distance, 1.5m for example.
-* You need to run "LidarTestingUtility", open connection, confirm that distance is measured stabile.  
+* You need to run "LidarTestingUtility", open connection, confirm that distance is measured stable.  
 * Set "Auto Request Batch" switch.  
 * Confirm that received signal is really high (see histogram width and "AVR WIDTH" value).  
 * Press "START" button in "Slow Recording" panel.
-* Begin to close **slowly** the receiving lens with something opaque. Confirm that light from laser can't reflect from that opaque object, and this object is not closing laser beam.
+* Begin to close **slowly** the receiving lens with something opaque (like black paperboard). Confirm that light from the laser can't reflect from that opaque object, and this object is not closing transmitted laser beam.
 * Confirm that you do not touch LIDAR, so distance must be stable during measurements.
 * Press "STOP" button in "Slow Recording" panel when received signal will be low (when histogram will be too wide and unstable).
 You need to collect at least 20-30 points with different amplitude using this method.
@@ -22,7 +22,7 @@ You need to collect at least 20-30 points with different amplitude using this me
 * Load calibration data using "Last File" or "Select File" buttons in "Open" group.
 Collected data should look so (every captured point is marked by small cross):  
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_calib1.png)  
- Horizontal axis is "WIDTH" in BINs, vertical axis is "START" offset (minimal "START" value from the log is used as zero level).  
+ Horizontal axis is "WIDTH" in BINs, vertical axis is "START" offset (minimal "START" value from the log is used as zero level) in BINs.  
 * You need to move "Fit Start" slider to set start position of the fitting process and press "Fit" button.  
 The resulting curve would be shown like at the picture above (red line). If this resulting curve looks fine, you can load its coefficients to the MCU by pressing "Send Coeffs. to MCU" button.
 * Press "Save to Flash" at "Main" page in "LidarTestingUtility".
