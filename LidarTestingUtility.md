@@ -51,7 +51,7 @@ There is a special function of logging averaged captured data presents in this u
   
 ## Calibration page  
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_calib1.png)  
-This page is used for calculating delay correction coefficients. See more information here: https://github.com/iliasam/OpenTOFLidar/wiki/Walk-error-calibration   
+This page is used for calculating delay correction coefficients. See more information here: [Walk error calibration](https://github.com/iliasam/OpenTOFLidar/wiki/Walk-error-calibration)   
 You need to load captured log file by pressing "Select File". After that a delay distribution plot will be shown. Horizontal axis is "WIDTH" in BINs, vertical axis is "START" offset (minimal "START" value from the log is used as zero level) - in BINs.  
 You need to move "Fit Start" slider to set start position of the fitting process and press "Fit" button.  
 The resulting curve would be shown with a red color like at the picture above.  
