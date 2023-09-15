@@ -22,7 +22,7 @@ There is a big article in Russian about this project: https://habr.com/ru/post/4
 
 That is how its components are assembled:  
 <img src="https://github.com/iliasam/OpenTOFLidar/blob/develop/Mechanical/Assembly2.png" height="600">  
-"Reference Plate" is not shown here, but is necessary for zero calibration in scanning mode.  
+"Reference Plate" is not shown here, but it is necessary for zero calibration in scanning mode.  
   
 Structure schematic of this LIDAR:  
 <img src="https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/structure.png" width="600">  
