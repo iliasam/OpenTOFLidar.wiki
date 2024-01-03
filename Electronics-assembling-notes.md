@@ -15,4 +15,4 @@ If you can get >100V, you can set target APD voltage using "APD Targ. Volt" - se
 8. Install TIA (DA3) and other components.  
 9. Install APD. Check pulses at J1 - they should appear if there is some object get close to laser and APD. Don't forget that APD gain is depending on "APD_V".  
 10. Install APD comparator components. Check pulses at the comparator output.
-11. Install BLDC motor driver. Check that motor is working. You can try to set PWM value manually at the utility ("Motor Settings" -> "Motor Manual PWM" -> "Set").  
+11. Install BLDC motor driver. Check that motor is working. You can try to set PWM value manually at the utility ("Motor Settings" -> "Motor Manual PWM" -> "Set") Right motor direction is CCW when you looking to the Lidar from the top.  
