@@ -4,6 +4,9 @@ Encoder consists of two main parts: encoder disc and optical sensor
 I have taken this disc from old ball mouse.  
 ![Encoder photo](https://i.ibb.co/yS0V8xr/encoder.jpg)  
 This disc have 65 slits, one of then is closed - it is zero angle reference mark.  
+See this drawing:  
+![image](https://github.com/iliasam/OpenTOFLidar/assets/10147086/14b0e153-e230-42ae-8cf0-a6365b1ab7b4)
+  
 Number of slits is defined in "config.h" file: "ENCODER_HOLES_CNT".  
 Diameter of the disc is 15.5 mm.  
 ### Optical sensor  
