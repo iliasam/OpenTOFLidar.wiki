@@ -11,6 +11,7 @@ Number of slits is defined in "config.h" file: "ENCODER_HOLES_CNT".
 Diameter of the disc is 15.5 mm.  
 ### Optical sensor  
 I have taken mine sensor from old printer so I can't give exact name of it. It is conventional opto-interrupter, with one LED and one NPN photo-transistor.  
+Closed opto-interrupter (no current through opto-transistor) is need to produce high level at the sensor output.  
 Notice that if you are using disc with a small diameter, you need to use sensor with small diameter of the optical beam - usually such sensors have smaller packages.   
 It is recommended to make sensor fixing adjustable - to change position of the light beam in relation to disc.  
 Sensor is connected to the PCB using 3 wires: +3.3V (ENC PWR), GND, Signal (connect it to P6 pad).  
