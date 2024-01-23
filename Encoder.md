@@ -21,6 +21,7 @@ This is how signal from the sensor should look at the oscilloscope when motor is
 Zero mark "pulse" is shown at the center of this image.  
   
 Signal from the sensor goes to comparator integrated to the MCU. Comparator reference voltage is 1.2V.
-See: "encoder_processing.c".
+See: "encoder_processing.c" and "config.h":  
+#define ENCODER_COMP_NEG_SRC            COMP_InvertingInput_1_2VREFINT
 
 
