@@ -3,7 +3,7 @@ Encoder consists of two main parts: encoder disc and optical sensor
 ### Encoder disc  
 I have taken this disc from old ball mouse.  
 ![Encoder photo](https://i.ibb.co/yS0V8xr/encoder.jpg)  
-This disc have 65 slits, one of then is closed (but it is counted - 64 opened + 1 closed) - it is zero angle reference mark.  
+This disc have 65 slits, one of them is closed (but it is counted too: 64 opened + 1 closed) - it is zero angle reference mark.  
 See this drawing:  
 ![image](https://github.com/iliasam/OpenTOFLidar/assets/10147086/14b0e153-e230-42ae-8cf0-a6365b1ab7b4)
   
