@@ -43,7 +43,7 @@ Right panel is used for controlling and setting parameters of the LIDAR.
 ***
 
 "Reset MCU" - send reset MCU request.  
-"Save to Flash" - request to save current MCU settings to Flash.  
+"Save to Flash" - request to save current MCU settings to Flash, including calibration data and motor settings.  
 
 ***
 
