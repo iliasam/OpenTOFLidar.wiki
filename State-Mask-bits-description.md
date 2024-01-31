@@ -7,5 +7,6 @@ bit3 (0x8) - Wrong number of encoder events. Encoder is dirty or wrong installed
 bit4 (0x10) - Mirror is stopped or encoder is not working  
 bit5 (0x20) - Mirror speed is too low or too high  
 bit6 (0x40) - No calibration values are set (see more info about calibration: https://github.com/iliasam/OpenTOFLidar/wiki/LidarTestingUtility).  
+bit7 (0x80) - UART busy. To much data to send at such UART speed.  
   
 You can press "Info" button in the "LidarTestingUtility" to get this description for active bits.  
