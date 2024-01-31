@@ -1,7 +1,7 @@
 This utility is used for testing LIDAR in non-scanning mode. It can be used for changing all parameters of the LIDAR.  
 Also it is used for testing work of the LIDAR.  
 It looks so:  
-![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_screen.png)  
+![image](https://github.com/iliasam/OpenTOFLidar/assets/10147086/f80b75f4-40b3-4279-ba74-5fb78f6b00de)
   
 All communication with LIDAR are made by serial port.  
 Button "Start" is used for sending "batch" measurements request (100 measurements).  
