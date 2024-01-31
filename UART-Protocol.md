@@ -6,3 +6,5 @@ There are two types of that packets:
 2. data_code = MAVLINK_LONG_PACKET_SCAN_CODE  (2) - used for sending measured distances in scanning mode.  
   
 UART baudrate is 500000 both in scanning and non-scanning modes.
+  
+See also: https://github.com/iliasam/OpenTOFLidar/wiki/State-Mask-bits-description  
