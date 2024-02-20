@@ -29,6 +29,7 @@ See: "encoder_processing.c" and "config.h":
 #define ENCODER_COMP_NEG_SRC            COMP_InvertingInput_1_2VREFINT
 
 ## Simulating encoder with Arduino  
+  
 If you are having problems with your encoder, you can try to simulate it with Arduino compatible board.
 Use this sketch:
 ```cpp
@@ -96,15 +97,18 @@ void loop()
 You need to set number of slits (holes) of your encoder - ENC_TOTAL_PAIRS .  
 You need to set suitable GPIO pin - SIM_PIN .  
 You can use any Arduino compatible board - I tested this sketch at ESP32 board with Arduino FW.  
-Just disconnect motor from your LIDAR board and connect GND and SIM_PIN to the LIDAR encoder input P6. This input **not **5V tolerant.
+Just **disconnect motor** from your LIDAR board and connect GND and SIM_PIN to the LIDAR encoder input P6. This input **not **5V tolerant.
 
 **Add patch to you "scanning_fw" Firmware**  
-In file dist_measurement.c  in function dist_measurement_recalculate_ref_distance()  
-add line `corr_ref_dist_bins = 50.0f;` before last  
+In file "dist_measurement.c"  in function dist_measurement_recalculate_ref_distance()  
+add line `corr_ref_dist_bins = 50.0f;` before the last  
 `dist_meas_zero_offset_bin = corr_ref_dist_bins - true_dist_bin;` line.  
 This is needed to disable Reference Plate distance corrections. I will not get accurate distance measurements in a such way, 
 but you can test that FW is detecting encoder pulses ad laser is controlled OK.  
-
+  
+Resulting image:
+![image](https://github.com/iliasam/OpenTOFLidar/assets/10147086/d0e5361c-e07e-4c03-8dec-712ac87ded93)
+Diameter of the circle is depending on distance to the object.
 
 
 
