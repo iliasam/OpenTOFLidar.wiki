@@ -97,7 +97,7 @@ void loop()
 You need to set number of slits (holes) of your encoder - ENC_TOTAL_PAIRS .  
 You need to set suitable GPIO pin - SIM_PIN .  
 You can use any Arduino compatible board - I tested this sketch at ESP32 board with Arduino FW.  
-Just **disconnect motor** from your LIDAR board and connect GND and SIM_PIN to the LIDAR encoder input P6. This input **not **5V tolerant.
+Just **disconnect motor and encoder** from your LIDAR board and connect GND and SIM_PIN to the LIDAR encoder input P6. This input **not** 5V tolerant.
 
 **Add patch to you "scanning_fw" Firmware**  
 In file "dist_measurement.c"  in function dist_measurement_recalculate_ref_distance()  
