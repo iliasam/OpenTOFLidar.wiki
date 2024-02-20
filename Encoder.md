@@ -103,7 +103,7 @@ Just **disconnect motor and encoder** from your LIDAR board and connect GND and 
 In file "dist_measurement.c"  in function dist_measurement_recalculate_ref_distance()  
 add line `corr_ref_dist_bins = 50.0f;` before the last  
 `dist_meas_zero_offset_bin = corr_ref_dist_bins - true_dist_bin;` line.  
-This is needed to disable Reference Plate distance corrections. I will not get accurate distance measurements in a such way, 
+This is needed to disable Reference Plate distance corrections. You will not get accurate distance measurements in a such way, 
 but you can test that FW is detecting encoder pulses ad laser is controlled OK.  
   
 Resulting image:
