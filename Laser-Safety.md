@@ -8,11 +8,11 @@ Lasers energy conversion efficiency is near 30%, which means that maximum optica
 
 There is no risk of continuous laser light - all energy for the laser is stored in C17 capacitor, current from power source to the laser is limited by R18 at 0.1A level. So laser would not emit light if some problem happens with MOSFET.  
   
-I had measured average power of the laser diode in 1 kHz mode (with "not_scanning_fw"), laser collimating lens was installed. It was near 0.4 mW. That means that real pulse energy is ~0.4 uJ. This mismatch with theory could be produced by additional losses in electronics and in lens.  
-This 0.4 mW of invisible laser radiation could be dangerous, so  
+I had measured average power of the laser diode in 1 kHz mode (with "not_scanning_fw"), laser collimating lens was installed. It was near 0.4 mW. That means that real pulse energy is ~0.4 uJ. This mismatch with theory can be produced by additional losses in electronics and in lens.  
+This 0.4 mW of invisible laser radiation can be dangerous, so  
 DO NOT WORK WITHOUT PROTECTION GLASSES IN NOT SCANNING MODE! PROTECTION GLASSES MUST BLOCK IR LIGHT. AVOID DIRECTING LASER TO REFLECTING SURFACES!  
 
 ### Scanning mode  
-Measurement rate could reach 11 kHz at 15 rotations/s (for 720 points per rotation). That means that average power could be 4.4 mW. That could be dangerous in "not scanning" mode, but in scanning mode laser beam is moving continuously, which decreases average power in single direction. Average optical power for every 0.5 deg sector is ~6 uW.  
+Measurement rate can reach 11 kHz at 15 rotations/s (for 720 points per rotation). That means that average power could be 4.4 mW. That could be dangerous in "not scanning" mode, but in scanning mode laser beam is moving continuously, which decreases average power in single direction. Average optical power for every 0.5 deg sector is ~6 uW.  
 
 DO NOT LOOK TO THE LASER THROUGH MAGNIFYING OPTICS IN ANY CASE!
