@@ -1,4 +1,4 @@
-This project is based on SPL PL90_3 laser diode. It's maximum pulsed optical power is 75W. It's wavelength is 905 nm.  
+This project is based on SPL PL90_3 laser diode. Its maximum pulsed optical power is 75W. Its wavelength is 905 nm.  
 BE CAREFUL - LASER IS EMITTING INVISIBLE LASER RADIATION, IT COULD BE DANGEROUS FOR YOUR EYES!
  
 The value of maximum pulsed power in my LIDAR is smaller because of smaller laser current (less that 20A in peak).  
