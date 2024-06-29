@@ -9,7 +9,7 @@ Simple diagram showing how TDC data is processed in lidar firmware.
 See [source code](https://github.com/iliasam/OpenTOFLidar/blob/develop/Firmware/not_scanning_fw/dist_measurement.c) and 
 [source code](https://github.com/iliasam/OpenTOFLidar/blob/develop/Firmware/scanning_fw/dist_measurement.c) for scanning mode.  
   
-"START, BIN" is measured by TDC.  
+"START, BIN" is measured by TDC (time-of-flight value).  
 "WIDTH, BIN" is measured by TDC. 
   
 "Reference zero distance, BIN" is calculated during scanning using measured distance to a "reference plate" and given real distance to the "reference plate".  
