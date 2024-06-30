@@ -13,7 +13,7 @@ All measurement must be done at the same distance, 1.5m for example. But do not 
 * You need to run "LidarTestingUtility", open connection, confirm that distance is measured stable.  
 * Set "Auto Request Batch" switch.  
 * Confirm that received signal is really high (see histogram width and "AVR WIDTH" value).  
-* Press "START" button in "Slow Recording" panel.
+* Press "START" button in "Slow Recording" panel. Utility is recording measurements now.
 * Begin to close **slowly** the receiving lens with something opaque (like black paperboard). Confirm that light from the laser can't reflect from that opaque object, and this object is not closing transmitted laser beam.
 * Confirm that you do not touch LIDAR, so distance must be stable during measurements.
 * Press "STOP" button in "Slow Recording" panel when received signal will be low (when histogram will be too wide and unstable).
