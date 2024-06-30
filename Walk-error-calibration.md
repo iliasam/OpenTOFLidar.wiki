@@ -1,5 +1,5 @@
 This calibration in needed to compensate walk error - error in time measurement, that appears because of changing amplitude of received signal.  
-Shape of received signal:  
+Shape of the received signal:  
 ![](https://img-fotki.yandex.ru/get/198361/14557097.6/0_10da03_2cd9184c_orig.bmp)  
 To compensate this error, MCU can calculate a special correction, based on measured pulse width (pulse width is correlated with pulse amplitude).  
 See this description: https://github.com/iliasam/OpenTOFLidar/wiki/TDC-data-processing  
