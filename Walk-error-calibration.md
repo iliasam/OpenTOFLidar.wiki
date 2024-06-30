@@ -26,6 +26,6 @@ Collected data should look so (every captured point is marked by small cross):
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/PC_Utility/testing_utility_calib1.png)  
  Horizontal axis is "WIDTH" in BINs, vertical axis is "START" offset (minimal "START" value from the recorded values is used as zero level) in BINs.  
 * You need to move "Fit Start" slider to set start position of the fitting process and press "Fit" button.  
-The resulting curve would be shown like at the picture above (red line). If this resulting curve looks fine, you can load its coefficients to the MCU by pressing "Send Coeffs. to MCU" button.
+The resulting curve should be shown like at the picture above (red line). If this resulting curve looks fine, you can load its coefficients to the MCU by pressing "Send Coeffs. to MCU" button.
 * Press "Save to Flash" at "Main" page in "LidarTestingUtility".
 
