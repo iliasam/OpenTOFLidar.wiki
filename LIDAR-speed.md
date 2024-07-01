@@ -1,7 +1,8 @@
 I tested my Lidar at 15 RPS (Hz) mirror speed.  
-That is corresponding to (15 Hz * (720 points/rotation)) = 10800 distance measurements per second (10.8kSPS).
+That is corresponding to (15 Hz * (720 points/rotation)) = 10800 distance measurements per second (**10.8kSPS**).
   
 At bigger scanning speed mirror vibration is higher, so I don't use it.  
+But I tested Lidar at 20RPS several times. This is near **14.4kSPS**.  
   
 What is the limiting factor for a scanning speed?  
 TDC, especially communicating with it.  
