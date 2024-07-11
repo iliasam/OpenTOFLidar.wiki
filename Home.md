@@ -27,8 +27,7 @@ That is how its components are assembled:
 Structure schematic of this LIDAR:  
 <img src="https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/structure.png" width="600">  
 
-This repository is still under development.  
-See project's Wiki for more information: https://github.com/iliasam/OpenTOFLidar/wiki  
+This repository is still under development.   
   
 Video about OpenTOFLidar:
 https://youtu.be/lTPH_Xa9yCk
