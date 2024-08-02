@@ -104,7 +104,7 @@ In file "dist_measurement.c"  in function dist_measurement_recalculate_ref_dista
 add line `corr_ref_dist_bins = 50.0f;` before the last  
 `dist_meas_zero_offset_bin = corr_ref_dist_bins - true_dist_bin;` line.  
 This is needed to disable Reference Plate distance corrections. You will not get accurate distance measurements in a such way, 
-but you can test that FW is detecting encoder pulses ad laser is controlled OK.  
+but you can test that FW is detecting encoder pulses and laser is controlled OK.  
   
 Resulting image:
 ![image](https://github.com/iliasam/OpenTOFLidar/assets/10147086/d0e5361c-e07e-4c03-8dec-712ac87ded93)
