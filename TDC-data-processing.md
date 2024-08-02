@@ -2,7 +2,7 @@ Simple diagram showing TDC lines:
 ![Drawing1](https://github.com/iliasam/OpenTOFLidar/assets/10147086/bb9e605b-25e4-4f16-acef-2a06e093279c)  
 STOP2 is configured for detecting rise and fall edges, so TDC will fix two events at STOP2.  
 TDC is calculating (STOP2[0]-STOP1) value inside it, ant is is "Time of Flight" value.  
-TDC is need to be reconfigured for calculating (STOP2[1]-STOP2[0]) value, which a width of received pulse.  
+TDC is need to be reconfigured for calculating (STOP2[1]-STOP2[0]) value, which is a width of received pulse.  
   
 Simple diagram showing how TDC data is processed in lidar firmware.  
 ![](https://github.com/iliasam/OpenTOFLidar/blob/develop/Images/DataProcessing.png)  
