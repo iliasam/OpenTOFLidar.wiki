@@ -31,7 +31,7 @@ Right panel is used for controlling and setting parameters of the LIDAR.
 "APD Targ. Volt" - APD target voltage. Used in auto-feedback mode.  
 "APD Volt. Feedback" - type of APD voltage controlling - manual (set PWM) of auto (set voltage).  
 "Comp Volt" - TIA comparator threshold voltage.  
-"Ref distance" - distance to a reference object. Used with **non-scanning firmware only**. You need to enter current distance to the object and press "SET" button. So this is a part of calibration.    
+"Ref distance" - distance to a reference object. Used with **non-scanning firmware only**. You need to enter current distance to the object (in mm) and press "SET" button. This is a part of zero distance calibration.    
 "BIN Length" - current TDC BIN length in mm. This value can be changed by "SET" button.
   
 "Raw TOF" - current delay between laser pulse and received signal, in BINs.  
