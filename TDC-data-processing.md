@@ -13,7 +13,7 @@ See [source code](https://github.com/iliasam/OpenTOFLidar/blob/develop/Firmware/
 "WIDTH, BIN" is measured by TDC. 
   
 "Reference zero distance, BIN" is calculated during scanning using measured distance to a "reference plate" and given real distance to the "reference plate".  
-Amplitude changing compensation is used to compensate time "[Walk error](https://github.com/iliasam/OpenTOFLidar/wiki/Walk-error-calibration)".  
+"Amplitude changing compensation" is used to compensate time "[Walk error](https://github.com/iliasam/OpenTOFLidar/wiki/Walk-error-calibration)".  
   
 "BIN length constant" value is stored in Flash, this value must be measured and programmed to the MCU during [BIN length calibration](https://github.com/iliasam/OpenTOFLidar/wiki/TDC-BIN-length-calculation).  
 See "BIN Length" value in "LidarTestingUtility".  
