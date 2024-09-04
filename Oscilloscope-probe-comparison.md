@@ -18,6 +18,8 @@ Tektronix, factory BNC-U.FL cable 🠕
 
 ***
 **Laser supply voltage 15V:**  
+  
+  
 <img src="https://raw.githubusercontent.com/iliasam/OpenTOFLidar/develop/Images/Oscilloscope/ProbeCompare/DSO%20016.BMP">.     
 Uni-T, factory BNC-U.FL cable 🠕  
   
