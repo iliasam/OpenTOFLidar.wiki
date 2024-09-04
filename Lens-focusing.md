@@ -18,6 +18,7 @@ Photodiode lens must be installed. Laser should be pointed to a wide surface at 
 You need to unscrew laser lens holder a bit, and move it along PCB surface. You need to find position with maximum received amplitude.  
 You should get TIA overdrive at good lens holder position (see animated GIF image):  
 ![image](https://habrastorage.org/getpro/habr/post_images/8ad/bdd/b90/8adbddb90802dd1a50bee564a32ac706.gif)   
+[CH1 is laser current, CH2 is TIA output]  
 Process of laser holder adjustment could be iterative: move lens, tighten screws a bit, move holder again.  
 At the end you should get fixed holder and high received amplitude.  
 
